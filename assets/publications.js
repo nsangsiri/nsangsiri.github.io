@@ -3,6 +3,12 @@
 
 const publications = [
     {
+        authors: '<strong class="text-green-700">Nawapon Sangsiri</strong> and Yufei Tao',
+        title: '**Monotone Classification with Asymmetric Penalties',
+        venue: 'To appear in Proceedings of the 30th International Conference on Database Theory (ICDT), 2027',
+    },
+
+    {
         authors: 'Tingting Duan, <strong class="text-green-700">Nawapon Sangsiri</strong> and Yufei Tao',
         title: '**I/O-Efficient ANN Search in Metric Spaces with Small Approximations',
         venue: 'To appear in Proceedings of the 30th International Conference on Database Theory (ICDT), 2027',

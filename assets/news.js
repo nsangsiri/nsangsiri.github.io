@@ -3,6 +3,10 @@
 
 const newsItems = [
     {
+        date: 'Dec 2026',
+        content: 'Our paper <em>Monotone Classification with Asymmetric Penalties</em> has been accepted to <strong>ICDT 2027</strong>!'
+    },
+    {
         date: 'May 2026',
         content: 'Our paper <em>I/O-Efficient ANN Search in Metric Spaces with Small Approximations</em> has been accepted to <strong>ICDT 2027</strong>!'
     },
